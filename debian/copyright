@@ -1,6 +1,6 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: android-system-gsi-33-bin
-Source: https://github.com/droidian/android-system-gsi-33-bin
+Upstream-Name: android-system-gsi-34-bin
+Source: https://github.com/droidian/android-system-gsi-34-bin
 
 Files: *
 Copyright: 2023 Bardia Moshiri <fakeshell@bardia.tech>
